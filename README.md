@@ -1,6 +1,8 @@
- <div align="center">
+&#x20;\<div align="center">
 
-![ORBIT Logo](./orbit-logo.webp)
+\<p align="center">
+&#x20; \<img src="./orbit-logo.webp" alt="ORBIT Logo" width="150">
+\</p>
 
 # ORBIT Desktop
 
@@ -10,7 +12,7 @@
 
 [Download Installer](./ORBIT_1.0.0_x64-setup.exe) · [Download Source Code](./ORBIT-Desktop-v1.0.0.zip)
 
-</div>
+\</div>
 
 ---
 
@@ -18,9 +20,9 @@
 
 ORBIT is a modern desktop launcher for Windows, designed to make accessing your favorite applications and files faster and easier.
 
-Instead of searching through folders or navigating multiple menus, ORBIT lets you organize your frequently used applications and files in a beautiful radial menu and access them using keyboard shortcuts.
+Instead of searching through folders or navigating multiple menus, ORBIT lets you organize your frequently used applications and files in a radial menu and access them using keyboard shortcuts.
 
-With its modern dark interface, smooth visual design, and customizable slots, ORBIT provides a different way to interact with your desktop.
+With its modern dark interface, subtle translucent surfaces, and customizable slots, ORBIT provides a different way to interact with your desktop.
 
 ## Screenshots
 
@@ -28,24 +30,25 @@ With its modern dark interface, smooth visual design, and customizable slots, OR
 
 ORBIT provides eight customizable slots arranged around a central menu. Each slot can be assigned to an application or file for quick access.
 
-![ORBIT Radial Menu](./radial-menu.webp)
+\<p align="center">   \<img src="./radial-menu.webp" alt="ORBIT Radial Menu" width="460"> \</p>
 
 ### 2. Control Center
 
 The Control Center allows you to manage your slots, view empty and occupied spaces, and configure your launcher.
 
-![ORBIT Control Center](./control-center.webp)
+\<p align="center">   \<img src="./control-center.webp" alt="ORBIT Control Center" width="460"> \</p>
 
 ### 3. Settings
 
 Customize your experience through the Settings panel.
 
 Available options include:
+
 - Interface language
 - Launch at system startup
 - Automatically close the menu after opening an item
 
-![ORBIT Settings](./settings.webp)
+\<p align="center">   \<img src="./settings.webp" alt="ORBIT Settings" width="460"> \</p>
 
 ---
 
@@ -60,17 +63,28 @@ Available options include:
 - **Language Settings:** Change the application interface language.
 - **Modern UI:** A dark interface with translucent surfaces and blue accent colors.
 
-## Installation
+## Installation on Windows
 
 1. Download `ORBIT_1.0.0_x64-setup.exe` from this repository.
-2. Run the installer.
-3. Follow the installation instructions.
-4. Launch ORBIT.
-5. Start adding your favorite applications and files.
+2. Open PowerShell in the folder where the installer was downloaded.
+3. Run the following command:
+
+```powershell
+.\ORBIT_1.0.0_x64-setup.exe
+```
+
+Alternatively, if the installer is in your Downloads folder, run:
+
+```powershell
+Start-Process "$HOME\Downloads\ORBIT_1.0.0_x64-setup.exe"
+```
+
+4. Follow the installation instructions.
+5. Launch ORBIT after installation.
 
 ## Getting Started
 
-1. Open ORBIT.
+1. Launch ORBIT.
 2. Press the radial menu shortcut to display the launcher.
 3. Select an empty slot.
 4. Choose an application or file using the system file picker.
@@ -79,45 +93,43 @@ Available options include:
 
 ## Keyboard Shortcuts
 
-| Action | Shortcut |
-|---|---|
-| Open Radial Menu | `Right Alt` |
-| Open Control Center | `Ctrl + Shift` |
-| Lock Radial Menu | `Right Alt + Space` |
+| Action              | Shortcut               |
+| ------------------- | ---------------------- |
+| Open Radial Menu    | `Right Alt`            |
+| Open Control Center | `Ctrl + Shift`         |
+| Lock Radial Menu    | `Right Alt + Space`    |
 | Lock Control Center | `Ctrl + Shift + Space` |
-| Navigate | `Arrow Keys` |
-| Select | `Enter` |
-| Close | `Esc` |
+| Navigate            | `Arrow Keys`           |
+| Select              | `Enter`                |
+| Close               | `Esc`                  |
 
 ## Repository Files
 
-The following files are available in the root directory of this repository:
+All project files and resources are available in the root directory:
 
-| File | Description |
-|---|---|
-| `ORBIT_1.0.0_x64-setup.exe` | Windows installer |
-| `ORBIT-Desktop-v1.0.0.zip` | Project source code |
-| `README.md` | Project documentation |
-| `orbit-logo.webp` | ORBIT application logo |
-| `radial-menu.webp` | Radial menu screenshot |
-| `control-center.webp` | Control Center screenshot |
-| `settings.webp` | Settings screenshot |
+| File                        | Description               |
+| --------------------------- | ------------------------- |
+| `ORBIT_1.0.0_x64-setup.exe` | Windows installer         |
+| `ORBIT-Desktop-v1.0.0.zip`  | Project source code       |
+| `README.md`                 | Project documentation     |
+| `orbit-logo.webp`           | ORBIT logo                |
+| `radial-menu.webp`          | Radial menu screenshot    |
+| `control-center.webp`       | Control Center screenshot |
+| `settings.webp`             | Settings screenshot       |
 
 ## Important Notice — Version 1.0.0
 
 This is the first public release of ORBIT.
 
-As with any first release, some bugs, unexpected behavior, or compatibility issues may occur depending on the user's system and Windows environment.
+As with any first release, some bugs, unexpected behavior, or compatibility issues may occur depending on the user's system, Windows version, or usage conditions.
 
-We are aware that the first version may not be perfect. We will continue improving the application, investigating reported problems, and fixing identified bugs in future releases.
+We understand that the first version may not be perfect. We will continue improving the application, investigating reported problems, and fixing identified bugs in future releases.
 
 Your feedback is important to us.
 
 If you encounter an issue, please report it through the GitHub Issues section. Include your Windows version, a description of the problem, and the steps required to reproduce it.
 
 ## Future Improvements
-
-Our plans for upcoming versions include:
 
 - Bug fixes and stability improvements
 - Better performance and resource optimization
@@ -133,8 +145,8 @@ Copyright © 2026 Alice
 
 ---
 
-<div align="center">
+\<div align="center">
 
 **ORBIT — Your desktop, within reach.**
 
-</div>
+\</div>
