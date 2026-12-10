@@ -1,133 +1,124 @@
  <div align="center">
+  <img src="./orbit-logo.webp" alt="ORBIT Logo" width="120" />
+  
+  # ORBIT Desktop
 
-<p>
-  <img src="https://raw.githubusercontent.com/alice-d3v/ORBIT-Desktop/main/orbit-logo.webp" width="145" alt="ORBIT Logo">
-</p>
+  ### A Modern Radial Desktop Launcher
 
-# ORBIT Desktop
-
-### A Modern Radial Desktop Launcher
-
-**Your favorite applications and files, just one shortcut away.**
-
-[Download Windows Installer](https://github.com/alice-d3v/ORBIT-Desktop/raw/refs/heads/main/ORBIT_1.0.0_x64-setup.exe) · [Source Code](https://github.com/alice-d3v/ORBIT-Desktop/raw/refs/heads/main/ORBIT-Desktop-v1.0.0.zip)
-
+  **Your favorite applications and files, just one shortcut away.**
+  
+  [Windows Installer](./ORBIT_1.0.0_x64-setup.exe) · [Source Code](./ORBIT-Desktop-v1.0.0.zip)
 </div>
 
 ---
 
 ## About ORBIT
 
-ORBIT is a modern desktop launcher for Windows that provides a fast and convenient way to access your favorite applications and files.
+ORBIT is a modern and customizable desktop launcher for Windows, designed to make accessing your favorite applications and files faster and easier.
 
-Instead of navigating through folders, searching the Start menu, or creating multiple desktop shortcuts, ORBIT allows you to organize frequently used items in a customizable radial menu.
+Inspired by the radial selection systems found in modern games, ORBIT brings a circular launcher interface to your desktop. With a keyboard shortcut, you can quickly access your frequently used applications and files without searching through folders or navigating the Start menu.
 
-Designed with a modern dark interface and a clean visual style, ORBIT brings your most important shortcuts together in one accessible place.
-
-The goal is simple: make desktop navigation faster, cleaner, and more convenient.
+ORBIT combines a clean dark interface, customizable shortcuts, and a convenient Control Center to provide a smoother desktop experience.
 
 ## Screenshots
 
 ### Radial Launcher
 
-The main radial interface provides eight customizable slots. Add your favorite applications or files and access them directly from the launcher.
+The main interface provides eight customizable slots for your favorite applications and files.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/alice-d3v/ORBIT-Desktop/main/radial-menu.webp" width="460" alt="ORBIT Radial Launcher">
-</p>
+<div align="center">
+  <img src="./radial-menu.webp" alt="ORBIT Radial Launcher" width="420" />
+</div>
 
 ### Control Center
 
-The Control Center provides a central place to manage your launcher slots. You can see which slots are empty and which ones are already configured.
+Manage your launcher slots and configure your shortcuts from one central interface.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/alice-d3v/ORBIT-Desktop/main/control-center.webp" width="460" alt="ORBIT Control Center">
-</p>
+<div align="center">
+  <img src="./control-center.webp" alt="ORBIT Control Center" width="420" />
+</div>
 
 ### Settings
 
-Customize ORBIT through its Settings panel.
+Customize the available application preferences and interface behavior.
 
-Available settings include interface language, launching at Windows startup, and automatically closing the menu after opening an item.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/alice-d3v/ORBIT-Desktop/main/settings.webp" width="460" alt="ORBIT Settings">
-</p>
+<div align="center">
+  <img src="./settings.webp" alt="ORBIT Settings" width="420" />
+</div>
 
 ---
 
 ## Features
 
-- **Radial Launcher:** Access your shortcuts through a circular menu.
-- **Eight Customizable Slots:** Configure up to eight application or file shortcuts.
-- **Application Support:** Add applications using the system file picker.
-- **File Support:** Add files to your launcher for quick access.
-- **Control Center:** Manage your slots from one central interface.
-- **Startup Integration:** Optionally launch ORBIT when you sign in to Windows.
-- **Automatic Menu Closing:** Optionally close the radial menu after successfully opening an item.
-- **Language Selection:** Change the interface language through Settings.
-- **Modern Interface:** A dark design with translucent surfaces and subtle accent colors.
+- **Radial Launcher:** Access applications and files through a circular menu.
+- **8 Customizable Slots:** Configure up to eight shortcuts.
+- **Application Support:** Add applications using the file picker.
+- **File Support:** Add files for quick access.
+- **Control Center:** Manage configured and empty slots.
+- **Startup Integration:** Optionally launch ORBIT when Windows starts.
+- **Automatic Menu Closing:** Configure the menu to close after opening an item.
+- **Language Selection:** Change the interface language.
+- **Modern Dark Interface:** A clean design with subtle visual effects.
 
 ## System Requirements
 
 - Windows 10 or Windows 11.
-- A compatible 64-bit Windows environment for the provided installer.
+- 64-bit Windows environment for the provided installer.
 - Sufficient disk space for installation.
-- Standard Windows desktop environment.
 
-## Installation Guide
+## Installation
 
-### Method 1 — Graphical Installation
+### Method 1 — Standard Installation
 
 1. Download `ORBIT_1.0.0_x64-setup.exe`.
-2. Open the downloaded file.
-3. Follow the installer instructions.
+2. Open the downloaded installer.
+3. Follow the installation wizard.
 4. Complete the installation.
 5. Launch ORBIT.
 
 ### Method 2 — Install Using PowerShell
 
-First, download the installer and make sure it is located in your Windows Downloads folder.
+Download the installer and place it in your Downloads folder.
 
-Open PowerShell and execute:
-
-```powershell
-cd "$HOME\Downloads"
-Start-Process -FilePath ".\ORBIT_1.0.0_x64-setup.exe" -Wait
-```
-
-Alternatively, launch the installer directly without changing directories:
+Open PowerShell and run:
 
 ```powershell
-Start-Process -FilePath "$HOME\Downloads\ORBIT_1.0.0_x64-setup.exe"
+$installer = "$HOME\Downloads\ORBIT_1.0.0_x64-setup.exe"
+
+if (Test-Path $installer) {
+    Start-Process -FilePath $installer
+} else {
+    Write-Host "Installer not found: $installer"
+}
 ```
 
 ### Method 3 — Install Using Command Prompt (CMD)
 
-Open Command Prompt and execute:
+Download the installer into your Downloads folder.
+
+Open CMD and run:
 
 ```cmd
-cd /d "%USERPROFILE%\Downloads"
-start "" "ORBIT_1.0.0_x64-setup.exe"
+if exist "%USERPROFILE%\Downloads\ORBIT_1.0.0_x64-setup.exe" (
+    start "" "%USERPROFILE%\Downloads\ORBIT_1.0.0_x64-setup.exe"
+) else (
+    echo Installer not found.
+)
 ```
 
-These commands launch the installer normally. Follow the installation wizard to complete setup.
-
-**Important:** The installer must be downloaded before running these commands. The source code ZIP is not an installer.
+**Note:** These commands launch the normal Windows installer. Follow the installation wizard to complete setup. The source code ZIP is not an installer.
 
 ## Getting Started
 
-After installing ORBIT:
-
-1. Launch the application.
-2. Use the radial menu shortcut to open the launcher.
+1. Launch ORBIT after installation.
+2. Open the radial launcher using its keyboard shortcut.
 3. Select an empty slot.
-4. Choose an application or file through the system file picker.
-5. Repeat the process to configure additional slots.
-6. Open the Control Center to manage your configured slots.
-7. Visit Settings to customize your preferences.
+4. Choose an application or file.
+5. Repeat to configure additional slots.
+6. Use the Control Center to manage your configured shortcuts.
+7. Open Settings to customize your preferences.
 
-New installations start with empty slots, allowing you to configure the launcher according to your needs.
+New installations start with empty slots so you can configure ORBIT according to your needs.
 
 ## Keyboard Shortcuts
 
@@ -143,65 +134,52 @@ New installations start with empty slots, allowing you to configure the launcher
 
 ## Settings
 
-ORBIT includes the following configuration options:
+ORBIT provides configuration options for:
 
-**Interface Language**
+- **Interface Language:** Change the available interface language.
+- **Launch at System Startup:** Start ORBIT automatically when signing in to Windows.
+- **Close Menu After Opening an Item:** Automatically close the radial menu after opening an item successfully.
 
-Choose the available interface language.
-
-**Launch at System Startup**
-
-Enable this option to start ORBIT automatically when you sign in to Windows.
-
-**Close Menu After Opening an Item**
-
-When enabled, the radial menu automatically closes after an item is opened successfully.
-
-## Repository Structure
-
-The following files are currently available in the repository root:
+## Repository Files
 
 | File | Description |
 |---|---|
-| `ORBIT_1.0.0_x64-setup.exe` | Windows installation package |
-| `ORBIT-Desktop-v1.0.0.zip` | Project source code archive |
-| `README.md` | Project documentation |
-| `orbit-logo.webp` | ORBIT logo |
-| `radial-menu.webp` | Radial launcher screenshot |
-| `control-center.webp` | Control Center screenshot |
-| `settings.webp` | Settings screenshot |
+| `orbit-logo.webp` | ORBIT Logo |
+| `radial-menu.webp` | Radial Launcher Screenshot |
+| `control-center.webp` | Control Center Screenshot |
+| `settings.webp` | Settings Screenshot |
+| `ORBIT_1.0.0_x64-setup.exe` | Windows Installer |
+| `ORBIT-Desktop-v1.0.0.zip` | Source Code Archive |
+| `README.md` | Project Documentation |
 
-## Version 1.0.0 — Important Notice
+## Version 1.0.0 — First Public Release
 
 ORBIT 1.0.0 is the first public release of the project.
 
-As this is the initial version, some bugs, unexpected behavior, or compatibility issues may still exist.
+As this is the initial release, some bugs, unexpected behavior, or compatibility issues may still occur.
 
-We are continuously working to improve the application. Identified problems and reported bugs will be investigated and addressed in future updates.
+We are continuously working to improve ORBIT's stability, performance, and overall user experience. Reported issues will be reviewed and addressed in future updates.
 
-We appreciate your patience and understanding while the project continues to develop.
+If you encounter a problem, please report it through the GitHub Issues section.
 
-If you experience a problem, please report it through the GitHub Issues section.
-
-When submitting a report, please include:
+When submitting a bug report, include:
 
 - Your Windows version.
-- A clear description of the issue.
-- The steps required to reproduce the problem.
+- A description of the issue.
+- Steps to reproduce the problem.
 - Screenshots or error messages, if available.
 
-Your feedback helps us make ORBIT more stable and reliable.
+Thank you for helping improve ORBIT.
 
 ## Future Development
 
 Planned improvements include:
 
-- Fixing reported bugs.
-- Improving application stability.
-- Optimizing CPU and memory usage.
-- Improving application and file management.
-- Refining the user interface.
-- Adding improvements based on community feedback.
+- Bug fixes and stability improvements.
+- Reduced CPU and memory usage.
+- Improved application and file management.
+- Interface refinements.
+- New features based on community feedback.
 
 ## Creator
 
