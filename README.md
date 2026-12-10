@@ -1,11 +1,14 @@
-<div align="center">
+ <div align="center">
 
-<img src="assets/orbit-logo.webp" alt="ORBIT logo" width="220">
+![ORBIT Logo](./orbit-logo.webp)
 
 # ORBIT Desktop
+
 ### A Fast, Radial Desktop Launcher
 
 **Your favorite apps and files, one shortcut away.**
+
+[Download Installer](./ORBIT_1.0.0_x64-setup.exe) · [Download Source Code](./ORBIT-Desktop-v1.0.0.zip)
 
 </div>
 
@@ -13,97 +16,114 @@
 
 ## About ORBIT
 
-ORBIT is a desktop launcher for Windows, designed to make opening your frequently used applications and files faster and easier.
+ORBIT is a modern desktop launcher for Windows, designed to make accessing your favorite applications and files faster and easier.
 
-Instead of searching through folders or navigating multiple menus, you can add your preferred apps and files to ORBIT's radial menu and access them with a keyboard shortcut.
+Instead of searching through folders or navigating multiple menus, ORBIT lets you organize your frequently used applications and files in a beautiful radial menu and access them using keyboard shortcuts.
 
-ORBIT features a modern dark interface, subtle translucent surfaces, and a radial layout focused on quick access and ease of use.
+With its modern dark interface, smooth visual design, and customizable slots, ORBIT provides a different way to interact with your desktop.
 
 ## Screenshots
 
-### Radial Menu
+### 1. Radial Launcher
 
-The radial menu starts with eight empty slots arranged around the center. Add your favorite applications or files to turn these slots into quick shortcuts.
+ORBIT provides eight customizable slots arranged around a central menu. Each slot can be assigned to an application or file for quick access.
 
-<p align="center">
-  <img src="assets/radial-menu.webp" alt="ORBIT radial menu" width="620">
-</p>
+![ORBIT Radial Menu](./radial-menu.webp)
 
-### Control Center
+### 2. Control Center
 
-The Control Center lets you review and manage your slots. It also displays the number of empty and occupied slots.
+The Control Center allows you to manage your slots, view empty and occupied spaces, and configure your launcher.
 
-<p align="center">
-  <img src="assets/control-center.webp" alt="ORBIT Control Center" width="620">
-</p>
+![ORBIT Control Center](./control-center.webp)
 
-### Settings
+### 3. Settings
 
-The Settings panel provides options for the interface language, launching ORBIT when you sign in to Windows, and automatically closing the menu after an item is opened successfully.
+Customize your experience through the Settings panel.
 
-<p align="center">
-  <img src="assets/settings.webp" alt="ORBIT settings" width="620">
-</p>
+Available options include:
+- Interface language
+- Launch at system startup
+- Automatically close the menu after opening an item
+
+![ORBIT Settings](./settings.webp)
+
+---
 
 ## Features
 
-- **Eight radial slots:** Keep up to eight favorite applications or files within quick reach.
-- **Custom shortcuts:** Assign applications and files to available slots.
-- **Control Center:** View and manage empty and occupied slots.
-- **Language setting:** Choose the interface language in Settings.
-- **Launch at startup:** Optionally start ORBIT when you sign in to Windows.
-- **Automatic menu closing:** Optionally close the radial menu after successfully opening an item.
-- **Modern interface:** A dark visual design with subtle translucent surfaces and soft accent colors.
+- **8 Customizable Slots:** Add your favorite applications and files.
+- **Radial Interface:** Access your shortcuts through a circular menu.
+- **Control Center:** Manage all slots in one place.
+- **Application and File Support:** Assign different files and applications to your slots.
+- **Startup Option:** Automatically launch ORBIT when Windows starts.
+- **Auto-Close Option:** Close the radial menu after successfully opening an item.
+- **Language Settings:** Change the application interface language.
+- **Modern UI:** A dark interface with translucent surfaces and blue accent colors.
 
-## Installation on Windows
+## Installation
 
-1. Download the ORBIT Windows installer (`.exe`) from the repository's **Releases** page.
-2. Double-click the downloaded installer.
-3. Follow the installation steps.
-4. Launch ORBIT after installation.
-5. To enable automatic startup, open the **Control Center**, go to **Settings**, and enable **Launch at system startup**.
-
-> Download the installer from the official Releases page. The `orbit.exe` file inside a `target` build folder is the application executable, not the packaged installer.
+1. Download `ORBIT_1.0.0_x64-setup.exe` from this repository.
+2. Run the installer.
+3. Follow the installation instructions.
+4. Launch ORBIT.
+5. Start adding your favorite applications and files.
 
 ## Getting Started
 
-1. Launch ORBIT.
-2. Use the radial-menu shortcut to open the launcher.
-3. Select an empty slot and choose the application or file you want to add using the system file picker.
-4. Open the Control Center whenever you want to review or manage your slots.
-5. Select a slot in the Control Center to configure or replace its item.
-6. Open Settings to adjust the interface language and startup behavior.
+1. Open ORBIT.
+2. Press the radial menu shortcut to display the launcher.
+3. Select an empty slot.
+4. Choose an application or file using the system file picker.
+5. Repeat the process for your other slots.
+6. Open the Control Center whenever you want to manage your shortcuts.
 
 ## Keyboard Shortcuts
 
 | Action | Shortcut |
 |---|---|
-| Open the radial menu | `Right Alt` |
-| Open the Control Center | `Ctrl + Shift` |
-| Lock the radial menu | `Right Alt + Space` |
-| Lock the Control Center | `Ctrl + Shift + Space` |
-| Navigate between options | `Arrow Keys` |
-| Select an option | `Enter` |
-| Close the menu or window | `Esc` |
+| Open Radial Menu | `Right Alt` |
+| Open Control Center | `Ctrl + Shift` |
+| Lock Radial Menu | `Right Alt + Space` |
+| Lock Control Center | `Ctrl + Shift + Space` |
+| Navigate | `Arrow Keys` |
+| Select | `Enter` |
+| Close | `Esc` |
 
-## Version 1.0.0 — Known Issues
+## Repository Files
 
-ORBIT 1.0.0 is the first release, so you may encounter bugs or unexpected behavior depending on your system, Windows version, or usage conditions.
+The following files are available in the root directory of this repository:
 
-We appreciate your patience and feedback. We will review reported issues and work to fix them in future releases while improving the application's stability and overall user experience.
+| File | Description |
+|---|---|
+| `ORBIT_1.0.0_x64-setup.exe` | Windows installer |
+| `ORBIT-Desktop-v1.0.0.zip` | Project source code |
+| `README.md` | Project documentation |
+| `orbit-logo.webp` | ORBIT application logo |
+| `radial-menu.webp` | Radial menu screenshot |
+| `control-center.webp` | Control Center screenshot |
+| `settings.webp` | Settings screenshot |
 
-If you encounter a problem, please open an **Issue** in this repository and include:
-- Your Windows version.
-- A description of what happened.
-- The steps needed to reproduce the issue.
-- Any relevant error message or screenshot.
+## Important Notice — Version 1.0.0
 
-## What's Next
+This is the first public release of ORBIT.
 
-- Fix reported bugs and improve stability.
-- Improve performance and resource usage.
-- Refine the process of adding and managing applications and files.
-- Improve the interface based on user feedback.
+As with any first release, some bugs, unexpected behavior, or compatibility issues may occur depending on the user's system and Windows environment.
+
+We are aware that the first version may not be perfect. We will continue improving the application, investigating reported problems, and fixing identified bugs in future releases.
+
+Your feedback is important to us.
+
+If you encounter an issue, please report it through the GitHub Issues section. Include your Windows version, a description of the problem, and the steps required to reproduce it.
+
+## Future Improvements
+
+Our plans for upcoming versions include:
+
+- Bug fixes and stability improvements
+- Better performance and resource optimization
+- Improved application and file management
+- User interface refinements
+- Additional features based on community feedback
 
 ## Creator
 
